@@ -17,4 +17,4 @@ Exercício pra explorar os diferentes tipos de funções que o PHP oferece, desd
 - `index.php` — página principal com os exemplos
 
 ---
-[Ver online](https://mirandaromario09.github.io/2-)
+[Ver online](https://mirandaromario09.github.io/estudo-php-funcoes-nativas-e-mais)
